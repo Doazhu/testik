@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подарочные наборы для бизнеса и близких | GiftBox</title>
+    <meta name="description" content="Корпоративные подарки и наборы для близких. Подарки с кофе, чаем, какао. Персонализация и быстрая доставка.">
+    <meta name="keywords" content="корпоративные подарки, наборы с кофе, подарки для бизнеса, персональные подарки">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="#" class="logo-link">GiftBox</a>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#business" class="nav-link active" data-section="business">Для бизнеса</a></li>
+                        <li><a href="#personal" class="nav-link" data-section="personal">Для близких</a></li>
+                        <li><a href="#about" class="nav-link">О компании</a></li>
+                        <li><a href="#cases" class="nav-link">Кейсы</a></li>
+                        <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="cta-button" onclick="openOrderForm()">Заказать подарок</button>
+                
+                <button class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Business Section -->
+        <section id="business-section" class="section active">
+            <!-- Hero Banner -->
+            <div class="hero business-hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Подарки, которые укрепляют бизнес</h1>
+                        <p class="hero-subtitle">Корпоративные наборы с кофе, чаем и какао для ваших партнеров и сотрудников</p>
+                        <button class="hero-cta" onclick="scrollToCategories()">Выбрать подарок</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="categories" id="categories">
+                <div class="container">
+                    <h2 class="section-title">Категории подарков</h2>
+                    <div class="categories-grid">
+                        <div class="category-card">
+                            <div class="category-icon">☕</div>
+                            <h3 class="category-title">Подарок с кофе</h3>
+                            <p class="category-description">Премиальные сорта кофе в стильной упаковке. Идеально для деловых встреч и корпоративных мероприятий.</p>
+                            <button class="category-btn" onclick="openCategoryDetails('coffee')">Подробнее</button>
+                        </div>
+                        
+                        <div class="category-card">
+                            <div class="category-icon">🍫</div>
+                            <h3 class="category-title">Подарок с какао</h3>
+                            <p class="category-description">Натуральное какао высшего качества. Создает атмосферу тепла и уюта в офисе.</p>
+                            <button class="category-btn" onclick="openCategoryDetails('cocoa')">Подробнее</button>
+                        </div>
+                        
+                        <div class="category-card">
+                            <div class="category-icon">🍃</div>
+                            <h3 class="category-title">Подарок с чаем</h3>
+                            <p class="category-description">Элитные сорта чая со всего мира. Способствует продуктивности и хорошему настроению команды.</p>
+                            <button class="category-btn" onclick="openCategoryDetails('tea')">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advantages -->
+            <div class="advantages">
+                <div class="container">
+                    <h2 class="section-title">Наши преимущества</h2>
+                    <div class="advantages-grid">
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🎯</div>
+                            <h3 class="advantage-title">Индивидуальный подход</h3>
+                            <p class="advantage-text">Создаем уникальные решения под ваши потребности и корпоративный стиль.</p>
+                        </div>
+                        
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🚀</div>
+                            <h3 class="advantage-title">Быстрая доставка</h3>
+                            <p class="advantage-text">Доставляем заказы в течение 3-5 рабочих дней по всей России.</p>
+                        </div>
+                        
+                        <div class="advantage-item">
+                            <div class="advantage-icon">✨</div>
+                            <h3 class="advantage-title">Персонализация</h3>
+                            <p class="advantage-text">Гравировка логотипа, индивидуальная упаковка и персональные поздравления.</p>
+                        </div>
+                        
+                        <div class="advantage-item">
+                            <div class="advantage-icon">⭐</div>
+                            <h3 class="advantage-title">Высокое качество</h3>
+                            <p class="advantage-text">Используем только премиальные материалы и проверенных поставщиков.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Examples -->
+            <div class="examples">
+                <div class="container">
+                    <h2 class="section-title">Примеры работ</h2>
+                    <div class="examples-slider">
+                        <div class="example-card">
+                            <div class="example-image">
+                                <img src="placeholder-business-1.jpg" alt="Корпоративный набор с кофе">
+                            </div>
+                            <div class="example-content">
+                                <h3 class="example-title">Набор "Деловое утро"</h3>
+                                <p class="example-price">от 2 500 руб.</p>
+                                <p class="example-description">Премиальный кофе, стильная кружка с гравировкой, печенье ручной работы в фирменной упаковке.</p>
+                                <button class="example-btn" onclick="openOrderForm('business-morning')">Оставить заявку</button>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-image">
+                                <img src="placeholder-business-2.jpg" alt="Корпоративный набор с чаем">
+                            </div>
+                            <div class="example-content">
+                                <h3 class="example-title">Набор "Чайная церемония"</h3>
+                                <p class="example-price">от 3 200 руб.</p>
+                                <p class="example-description">Элитный чай, фарфоровая чашка, мед в стеклянной баночке, деревянная ложечка.</p>
+                                <button class="example-btn" onclick="openOrderForm('tea-ceremony')">Оставить заявку</button>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-image">
+                                <img src="placeholder-business-3.jpg" alt="Корпоративный набор с какао">
+                            </div>
+                            <div class="example-content">
+                                <h3 class="example-title">Набор "Теплые моменты"</h3>
+                                <p class="example-price">от 2 800 руб.</p>
+                                <p class="example-description">Натуральное какао, маршмеллоу, термокружка, шоколадные конфеты в подарочной коробке.</p>
+                                <button class="example-btn" onclick="openOrderForm('warm-moments')">Оставить заявку</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal Section -->
+        <section id="personal-section" class="section personal-section">
+            <!-- Hero Banner -->
+            <div class="hero personal-hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Подарки для самых близких</h1>
+                        <p class="hero-subtitle">Создайте особые моменты с нашими уютными наборами для семьи и друзей</p>
+                        <button class="hero-cta" onclick="scrollToPersonalCategories()">Подобрать подарок</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Block -->
+            <div class="personal-contacts">
+                <div class="container">
+                    <div class="contacts-grid">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <a href="tel:+79001234567" class="contact-link">+7 (900) 123-45-67</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:info@giftbox.ru" class="contact-link">info@giftbox.ru</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <a href="#" class="contact-link">Написать в чат</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Personal Categories -->
+            <div class="categories personal-categories" id="personal-categories">
+                <div class="container">
+                    <h2 class="section-title">Наборы для близких</h2>
+                    <div class="categories-grid">
+                        <div class="category-card">
+                            <div class="category-icon">🏠</div>
+                            <h3 class="category-title">Набор для уюта</h3>
+                            <p class="category-description">Создайте атмосферу тепла и комфорта дома с нашими уютными наборами.</p>
+                            <button class="category-btn" onclick="openPersonalForm('cozy')">Заказать</button>
+                        </div>
+                        
+                        <div class="category-card">
+                            <div class="category-icon">❤️</div>
+                            <h3 class="category-title">Подарок с теплом</h3>
+                            <p class="category-description">Покажите свою заботу близким с помощью наших особенных наборов.</p>
+                            <button class="category-btn" onclick="openPersonalForm('warm')">Заказать</button>
+                        </div>
+                        
+                        <div class="category-card">
+                            <div class="category-icon">🎉</div>
+                            <h3 class="category-title">Праздничный набор</h3>
+                            <p class="category-description">Сделайте любой праздник незабываемым с нашими тематическими наборами.</p>
+                            <button class="category-btn" onclick="openPersonalForm('holiday')">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Personal Examples -->
+            <div class="examples personal-examples">
+                <div class="container">
+                    <h2 class="section-title">Наши наборы</h2>
+                    <div class="examples-slider">
+                        <div class="example-card">
+                            <div class="example-image">
+                                <img src="placeholder-personal-1.jpg" alt="Семейный набор">
+                            </div>
+                            <div class="example-content">
+                                <h3 class="example-title">Семейный вечер</h3>
+                                <p class="example-price">от 1 800 руб.</p>
+                                <p class="example-description">Ароматный чай, домашнее печенье, свеча, теплый плед в красивой упаковке.</p>
+                                <button class="example-btn" onclick="openPersonalOrderForm('family-evening')">Заказать</button>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-image">
+                                <img src="placeholder-personal-2.jpg" alt="Романтический набор">
+                            </div>
+                            <div class="example-content">
+                                <h3 class="example-title">Для двоих</h3>
+                                <p class="example-price">от 2 400 руб.</p>
+                                <p class="example-description">Кофе для двоих, шоколад, красивые чашки, открытка с персональным поздравлением.</p>
+                                <button class="example-btn" onclick="openPersonalOrderForm('for-two')">Заказать</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <div class="footer-contacts">
+                        <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                        <p><a href="mailto:info@giftbox.ru">info@giftbox.ru</a></p>
+                        <p>г. Москва, ул. Примерная, д. 1</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Социальные сети</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">VK</a>
+                        <a href="#" class="social-link">Telegram</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Подписка на рассылку</h3>
+                    <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                        <input type="email" placeholder="Ваш email" class="newsletter-input" required>
+                        <button type="submit" class="newsletter-btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Политика конфиденциальности</a>
+                    <a href="#" class="footer-link">Условия заказа</a>
+                </div>
+                <p class="copyright">© 2025 GiftBox. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Form Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeOrderForm()">&times;</span>
+            <h2 class="modal-title">Оставить заявку</h2>
+            <form class="order-form" onsubmit="submitOrder(event)">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="tel" name="phone" placeholder="Телефон" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <textarea name="message" placeholder="Сообщение" rows="4"></textarea>
+                <input type="hidden" name="product" id="selectedProduct">
+                <button type="submit" class="submit-btn">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
